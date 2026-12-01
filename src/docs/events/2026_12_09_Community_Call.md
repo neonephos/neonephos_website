@@ -11,7 +11,8 @@ published: true
 
 # NeoNephos November Community Call
 
-On December 09 (ADD TEXT)
+On December 09 we again host our NeoNephos Community call. The schedule is to be determined but you can expect foundational updates in addition to a presentation by one of our projects!
+
 December 09, 2026
 
 🕓 16:00 CET
