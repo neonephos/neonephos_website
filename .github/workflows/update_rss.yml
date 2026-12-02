@@ -2,7 +2,7 @@ name: Update Project Releases RSS
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # daily at 12:00 UTC
+    - cron: "0 12 * * *" # daily at 12:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -55,30 +55,32 @@ jobs:
 
           CONTENT_B64=$(base64 -w 0 "$FILE_PATH")
 
-          # Create a GitHub-signed commit via GraphQL
-          gh api graphql -f query='
-            mutation($input: CreateCommitOnBranchInput!) {
-              createCommitOnBranch(input: $input) {
-                commit { url }
+          # Create a GitHub-signed commit via GraphQL using stdin (--input -) to avoid ARG_MAX limits
+          gh api graphql --input - <<EOF >/dev/null
+          {
+            "query": "mutation(\$input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: \$input) { commit { url } } }",
+            "variables": {
+              "input": {
+                "branch": {
+                  "repositoryNameWithOwner": "${{ github.repository }}",
+                  "branchName": "${BRANCH}"
+                },
+                "message": {
+                  "headline": "Update project releases RSS feed"
+                },
+                "fileChanges": {
+                  "additions": [
+                    {
+                      "path": "${FILE_PATH}",
+                      "contents": "${CONTENT_B64}"
+                    }
+                  ]
+                },
+                "expectedHeadOid": "${BASE_OID}"
               }
-            }' -f input="{
-              \"branch\": {
-                \"repositoryNameWithOwner\": \"${{ github.repository }}\",
-                \"branchName\": \"${BRANCH}\"
-              },
-              \"message\": {
-                \"headline\": \"Update project releases RSS feed\"
-              },
-              \"fileChanges\": {
-                \"additions\": [
-                  {
-                    \"path\": \"${FILE_PATH}\",
-                    \"contents\": \"${CONTENT_B64}\"
-                  }
-                ]
-              },
-              \"expectedHeadOid\": \"${BASE_OID}\"
-            }"
+            }
+          }
+          EOF
 
           # Open PR if none exists for this branch
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
