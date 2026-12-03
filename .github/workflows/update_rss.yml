@@ -2,8 +2,7 @@ name: Update Project Releases RSS
 
 on:
   schedule:
-    - cron: "0 12 * * *"   # daily at 12:00 UTC
-
+    - cron: "0 12 * * *" # daily at 12:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -31,13 +30,63 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python src/helper_scripts/update_project_releases_rss.py
 
-      - name: Create Pull Request
-        uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
-        with:
-          commit-message: "Update project releases RSS feed"
-          title: "[Bot]: Update project releases RSS feed"
-          body: "Automated update of the project releases RSS feed."
-          branch: "update-project-releases-rss"
-          sign-commits: true
-          add-paths: |
-            src/docs/public/feeds/project/rss.xml
+      - name: Create signed commit and Pull Request via GitHub API
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: update-project-releases-rss
+          FILE_PATH: src/docs/public/feeds/project/rss.xml
+        run: |
+          if git diff --quiet "$FILE_PATH"; then
+            echo "No changes to RSS feed."
+            exit 0
+          fi
+
+          BASE_BRANCH=$(gh repo view --json defaultBranchRef -q .defaultBranchRef.name)
+          BASE_OID=$(gh api "repos/${{ github.repository }}/git/ref/heads/${BASE_BRANCH}" -q .object.sha)
+
+          # Create or force-update the target branch to base OID
+          if gh api "repos/${{ github.repository }}/git/ref/heads/${BRANCH}" >/dev/null 2>&1; then
+            gh api -X PATCH "repos/${{ github.repository }}/git/refs/heads/${BRANCH}" \
+              -f sha="$BASE_OID" -F force=true >/dev/null
+          else
+            gh api -X POST "repos/${{ github.repository }}/git/refs" \
+              -f ref="refs/heads/${BRANCH}" -f sha="$BASE_OID" >/dev/null
+          fi
+
+          CONTENT_B64=$(base64 -w 0 "$FILE_PATH")
+
+          # Create a GitHub-signed commit via GraphQL using stdin (--input -) to avoid ARG_MAX limits
+          gh api graphql --input - <<EOF >/dev/null
+          {
+            "query": "mutation(\$input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: \$input) { commit { url } } }",
+            "variables": {
+              "input": {
+                "branch": {
+                  "repositoryNameWithOwner": "${{ github.repository }}",
+                  "branchName": "${BRANCH}"
+                },
+                "message": {
+                  "headline": "Update project releases RSS feed"
+                },
+                "fileChanges": {
+                  "additions": [
+                    {
+                      "path": "${FILE_PATH}",
+                      "contents": "${CONTENT_B64}"
+                    }
+                  ]
+                },
+                "expectedHeadOid": "${BASE_OID}"
+              }
+            }
+          }
+          EOF
+
+          # Open PR if none exists for this branch
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number -q '.[].number')" ]; then
+            gh pr create \
+              --base "$BASE_BRANCH" \
+              --head "$BRANCH" \
+              --title "[Bot]: Update project releases RSS feed" \
+              --body "Automated update of the project releases RSS feed."
+          fi
