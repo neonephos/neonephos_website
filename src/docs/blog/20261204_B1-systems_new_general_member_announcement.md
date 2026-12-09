@@ -1,5 +1,5 @@
 ---
-title: "New Associate Member Announcement"
+title: "New General Member Announcement"
 date: "2026-12-04"
 banner: "assets/blog/20261204_neonephos_b1-systems_general_member_announcement_banner.svg"
 authors:
