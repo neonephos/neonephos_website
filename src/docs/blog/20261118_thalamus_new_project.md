@@ -14,7 +14,7 @@ published: true
 
 # Thalamus has been accepted into the NeoNephos Foundation
 
-We are proud to announce the addition of [Thalamus](https://cobaltcore-dev.github.io/thalamus/v0.2.0/) into NeoNephos! The interested reader may recall that Thalamus was previously [a part of our CobaltCore project](https://github.com/cobaltcore-dev/thalamus/blob/main/CHARTER.md). However, it has outgrown its host and is now a dedicated NNF project along with all the benefits and responsibilities that come with it.
+We are proud to announce the addition of [Thalamus](https://github.com/thalamus-ai) into NeoNephos! The interested reader may recall that Thalamus was previously [a part of our CobaltCore project](https://github.com/cobaltcore-dev/thalamus/blob/main/CHARTER.md). However, it has outgrown its host and is now a dedicated NNF project along with all the benefits and responsibilities that come with it.
 
 In [their own words](https://cobaltcore-dev.github.io/thalamus/v0.2.0/):
 
