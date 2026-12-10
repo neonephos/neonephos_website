@@ -70,6 +70,11 @@ tiles:
     linkUrl: "https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion/topic/newsfeed/with/578880018"
 alternates: []
 observers:
+  - name: "Alexandra H"
+    imgsrc: "https://lfx-cdn-prod.s3.amazonaws.com/users/avatar/a.png"
+    role: "Generic Observer"
+    details:
+    linkedin:
   - name: "Alexandra Haenig"
     imgsrc: "https://lfx-cdn-prod.s3.amazonaws.com/users/avatar/a.png"
     role: "Generic Observer"

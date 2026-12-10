@@ -28,6 +28,11 @@ members:
     role: "Chairperson and TAC Representative"
     details: "Software Architect and Technical Project Manager at SAP with over 25 years of experience in enterprise software development, including more than 20 years in architecture and 15+ years in cloud development.\nI have served as both member and chair of several international and cross-company initiatives, industry standards bodies, and open-source projects. I also speak at conferences and actively mentor engineers and architects."
     linkedin: "https://linkedin.com/in/florianmueller"
+  - name: "Arno Uhlig"
+    imgsrc: "https://avatars-public.downloads.lfx.community/avatars/arnouhlig?v=1796808631"
+    role: "SAP SE Representative"
+    details:
+    linkedin: "https://linkedin.com/in/arno-uhlig-317437a9"
   - name: "Andre Russ"
     imgsrc: "https://platform-logos-myprofile-api-prod.s3.us-east-2.amazonaws.com/gehoern.png?v=1774619265634"
     role: "Project Representative"
