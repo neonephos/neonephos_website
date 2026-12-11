@@ -11,7 +11,7 @@ published: true
 ---
 ##  Clyso Day 2027
 
-Next month Vasu Chandrasekhara will represent the NeoNephos Foundation at the Clyso Day 2027 in Cologne. Sign up for the Event to connect with IT decision-makers, architects, and engineers to discuss Discuss how growing data volumes, changing workloads, cost pressure and the push for technological independence are taking legacy infrastructure to its limits, and how organisations can evolve without disrupting production, including where Software-Defined Storage really adds value. Vasu's Session "Sovereignty = func(Ecosystems, Interoperability)" is right after Lunch! 
+On January 8th Vasu Chandrasekhara will represent the NeoNephos Foundation at the Clyso Day 2027 in Cologne. Sign up for the Event to connect with IT decision-makers, architects, and engineers to discuss Discuss how growing data volumes, changing workloads, cost pressure and the push for technological independence are taking legacy infrastructure to its limits, and how organisations can evolve without disrupting production, including where Software-Defined Storage really adds value. Vasu's Session "Sovereignty = func(Ecosystems, Interoperability)" is right after Lunch! 
 
 January 8, 2027
 Hilton, Cologne
