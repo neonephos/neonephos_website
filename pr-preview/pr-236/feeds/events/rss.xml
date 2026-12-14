@@ -611,22 +611,19 @@ Vasu Chandrasekhara – Advisor to the NeoNephos Foundation</p>
     <link>https://neonephos.org/events/2026_07_21_MCK_Meeting_Series</link>
     <guid>https://neonephos.org/events/2026_07_21_MCK_Meeting_Series</guid>
     <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[<p><img src="https://neonephos.org/assets/events/20260721_mck_neonephos_series_banner.svg" alt="MCK Meeting Series banner" /></p><h1 id="neonephos-meeting-series" tabindex="-1">NeoNephos Meeting Series <a class="header-anchor" href="#neonephos-meeting-series" aria-label="Permalink to &quot;NeoNephos Meeting Series&quot;">&ZeroWidthSpace;</a></h1>
-<p>It's MCK time! The next IPCEI-CIS Workstream 2 Multi Cluster Kubernetes (MCK) meeting session will be held on the <strong>21th of July from 10:00-11:30 am CET</strong>.</p>
-<p>Agenda:</p>
-<ul>
-<li>40 min: <strong>Bring Your Own Cluster: Hosting a Sovereign Workload Anywhere in the EU</strong>: Digital sovereignty means running your workloads where you choose, under your own control, without being locked
-into a single provider. This session introduces the Apeiro Showroom, the integration environment where Apeiro
-components are brought together into one working landscape, and gives a short recap of Platform Mesh, the multi
-tenant orchestration layer that lets consumers order and consume services from different providers through one
-consistent, Kubernetes-native interface. The main part is a live demo of SimpleCluster, our Bring Your Own Cluster scenario: a Kubernetes cluster is ordered
-like any other service, whether provisioned by a European cloud provider or brought along self-hosted, and a sovereign
-LLM chat service is deployed onto it as an example workload. Cluster provider and workload are deliberately
-interchangeable; the point is the open, provider-neutral consumption path Apeiro enables: the same journey,
-wherever you host.</li>
-</ul>
+    <description><![CDATA[<p><img src="https://neonephos.org/assets/events/20260721_mck_neonephos_series_banner.svg" alt="MCK Meeting Series banner" /></p><h1 id="ipcei-cis-mck-meeting-wireapi-and-vendor-neutral-network-configuration" tabindex="-1">IPCEI-CIS MCK Meeting: WireAPI and Vendor-Neutral Network Configuration <a class="header-anchor" href="#ipcei-cis-mck-meeting-wireapi-and-vendor-neutral-network-configuration" aria-label="Permalink to &quot;IPCEI-CIS MCK Meeting: WireAPI and Vendor-Neutral Network Configuration&quot;">&ZeroWidthSpace;</a></h1>
+<p>Join the next IPCEI-CIS Multi-Cluster Kubernetes (MCK) Meeting on December 15, 2026, featuring a technical presentation and demo of WireAPI.</p>
+<p>WireAPI: Vendor-Neutral Network Configuration
+Managing networks across different vendors often requires device-specific configurations and separate automation tools.
+WireAPI takes a different approach. Built on Kubernetes, it allows network operators to declare their desired network state while controllers handle the configuration of individual devices. The session will explore how WireAPI uses Kubernetes Custom Resource Definitions (CRDs) and controllers to simplify network automation across vendors.
+<strong>Eric Pujol</strong>, <strong>Sebastian Wagner</strong>, and <strong>Franziska Lichtblau</strong> will introduce the project and demonstrate a practical EVPN-VXLAN example involving Cisco NX-OS and Nokia SR Linux.</p>
+<p>WireAPI is being contributed to the NeoNephos Foundation as part of the ApeiroRA workstream under IPCEI-CIS.
+The presentation will be followed by a Q&amp;A session.</p>
+<p>Event Details
+📅 December 15, 2026
+🕙 10:00 CET</p>
+<p>We look forward to the technical exchange and discussion! 👉 As always, join the meeting <a href="https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjgzOGUxNTItYjBjYy00NWZlLThkMjktNGZhMzM0NTg3MjZl%40thread.v2/0?context=%7b%22Tid%22%3a%2242f7676c-f455-423c-82f6-dc2d99791af7%22%2c%22Oid%22%3a%22f448159f-8442-4772-945c-ad5c1d621625%22%7d" target="_blank" rel="noreferrer">here</a>.</p>
 <hr>
-<p>👉 As always, join the meeting <a href="https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjgzOGUxNTItYjBjYy00NWZlLThkMjktNGZhMzM0NTg3MjZl%40thread.v2/0?context=%7b%22Tid%22%3a%2242f7676c-f455-423c-82f6-dc2d99791af7%22%2c%22Oid%22%3a%22f448159f-8442-4772-945c-ad5c1d621625%22%7d" target="_blank" rel="noreferrer">here</a>.</p>
 ]]></description>
   </item>
   <item>
@@ -1089,9 +1086,29 @@ Apart from the usual foundational updates we once again also have a project pres
 ]]></description>
   </item>
   <item>
+    <title><![CDATA[MCK Meeting Series]]></title>
+    <link>https://neonephos.org/events/2026_12_15_MCK_Meeting_Series</link>
+    <guid>https://neonephos.org/events/2026_12_15_MCK_Meeting_Series</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[<p><img src="https://neonephos.org/assets/events/20261215_mck_neonephos_series_banner.svg" alt="MCK Meeting Series banner" /></p><h1 id="ipcei-cis-mck-meeting-wireapi-and-vendor-neutral-network-configuration" tabindex="-1">IPCEI-CIS MCK Meeting: WireAPI and Vendor-Neutral Network Configuration <a class="header-anchor" href="#ipcei-cis-mck-meeting-wireapi-and-vendor-neutral-network-configuration" aria-label="Permalink to &quot;IPCEI-CIS MCK Meeting: WireAPI and Vendor-Neutral Network Configuration&quot;">&ZeroWidthSpace;</a></h1>
+<p>Join the next IPCEI-CIS Multi-Cluster Kubernetes (MCK) Meeting on December 15, 2026, featuring a technical presentation and demo of WireAPI.</p>
+<p>WireAPI: Vendor-Neutral Network Configuration
+Managing networks across different vendors often requires device-specific configurations and separate automation tools.
+WireAPI takes a different approach. Built on Kubernetes, it allows network operators to declare their desired network state while controllers handle the configuration of individual devices. The session will explore how WireAPI uses Kubernetes Custom Resource Definitions (CRDs) and controllers to simplify network automation across vendors.
+<strong>Eric Pujol</strong>, <strong>Sebastian Wagner</strong>, and <strong>Franziska Lichtblau</strong> will introduce the project and demonstrate a practical EVPN-VXLAN example involving Cisco NX-OS and Nokia SR Linux.</p>
+<p>WireAPI is being contributed to the NeoNephos Foundation as part of the ApeiroRA workstream under IPCEI-CIS.
+The presentation will be followed by a Q&amp;A session.</p>
+<p>Event Details
+📅 December 15, 2026
+🕙 10:00 CET</p>
+<p>We look forward to the technical exchange and discussion! 👉 As always, join the meeting <a href="https://teams.microsoft.com/l/meetup-join/19%3ameeting_NjgzOGUxNTItYjBjYy00NWZlLThkMjktNGZhMzM0NTg3MjZl%40thread.v2/0?context=%7b%22Tid%22%3a%2242f7676c-f455-423c-82f6-dc2d99791af7%22%2c%22Oid%22%3a%22f448159f-8442-4772-945c-ad5c1d621625%22%7d" target="_blank" rel="noreferrer">here</a>.</p>
+<hr>
+]]></description>
+  </item>
+  <item>
     <title><![CDATA[Fosdem 2027]]></title>
-    <link>https://neonephos.org/events/2027_01_30_Bitkom_Brussles</link>
-    <guid>https://neonephos.org/events/2027_01_30_Bitkom_Brussles</guid>
+    <link>https://neonephos.org/events/2027_01_30_Fosdem_Brussles</link>
+    <guid>https://neonephos.org/events/2027_01_30_Fosdem_Brussles</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[<p><img src="https://neonephos.org/assets/events/20270130_fosdem_brussels_banner.svg" alt="Fosdem 2027 banner" /></p><h2 id="meet-nnf-at-fosdem-2027" tabindex="-1">Meet NNF at FOSDEM 2027 <a class="header-anchor" href="#meet-nnf-at-fosdem-2027" aria-label="Permalink to &quot;Meet NNF at FOSDEM 2027&quot;">&ZeroWidthSpace;</a></h2>
 <p><a href="https://fosdem.org/2027/" target="_blank" rel="noreferrer">FOSDEM</a> is Europe's largest free event for open source developers. It takes place on 30 and 31 January 2027 at the ULB Solbosch campus in Brussels, and attendance is free, with no registration needed.</p>
