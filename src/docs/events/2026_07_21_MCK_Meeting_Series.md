@@ -9,21 +9,24 @@ tags: ["neonephos", "mck","ipcei"]
 published: true
 ---
 
-# NeoNephos Meeting Series
+# IPCEI-CIS MCK Meeting: WireAPI and Vendor-Neutral Network Configuration
 
-It's MCK time! The next IPCEI-CIS Workstream 2 Multi Cluster Kubernetes (MCK) meeting session will be held on the **21th of July from 10:00-11:30 am CET**. 
+Join the next IPCEI-CIS Multi-Cluster Kubernetes (MCK) Meeting on December 15, 2026, featuring a technical presentation and demo of WireAPI.
 
-Agenda:
- 
-- 40 min: **Bring Your Own Cluster: Hosting a Sovereign Workload Anywhere in the EU**: Digital sovereignty means running your workloads where you choose, under your own control, without being locked
-into a single provider. This session introduces the Apeiro Showroom, the integration environment where Apeiro
-components are brought together into one working landscape, and gives a short recap of Platform Mesh, the multi
-tenant orchestration layer that lets consumers order and consume services from different providers through one
-consistent, Kubernetes-native interface. The main part is a live demo of SimpleCluster, our Bring Your Own Cluster scenario: a Kubernetes cluster is ordered
-like any other service, whether provisioned by a European cloud provider or brought along self-hosted, and a sovereign
-LLM chat service is deployed onto it as an example workload. Cluster provider and workload are deliberately
-interchangeable; the point is the open, provider-neutral consumption path Apeiro enables: the same journey,
-wherever you host.
+WireAPI: Vendor-Neutral Network Configuration
+Managing networks across different vendors often requires device-specific configurations and separate automation tools.
+WireAPI takes a different approach. Built on Kubernetes, it allows network operators to declare their desired network state while controllers handle the configuration of individual devices. The session will explore how WireAPI uses Kubernetes Custom Resource Definitions (CRDs) and controllers to simplify network automation across vendors.
+**Eric Pujol**, **Sebastian Wagner**, and **Franziska Lichtblau** will introduce the project and demonstrate a practical EVPN-VXLAN example involving Cisco NX-OS and Nokia SR Linux.
+
+WireAPI is being contributed to the NeoNephos Foundation as part of the ApeiroRA workstream under IPCEI-CIS.
+The presentation will be followed by a Q&A session.
+
+Event Details
+📅 December 15, 2026
+🕙 10:00 CET
+💻 Online Meeting: LINK
+
+We look forward to the technical exchange and discussion!
 
 ---
 
