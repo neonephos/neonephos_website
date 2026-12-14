@@ -1,7 +1,7 @@
 ---
 title: "CLYSO Day 2027"
 date: "2027-03-15"
-banner: "assets/events/20270108_clyso_day_banner_cologne.svg"
+banner: "assets/events/20270108_clyso_day_cologne_banner.svg"
 bannerMobile: "assets/events/20270108_clyso_day_cologne_banner_mobile.svg"
 bannerSmall: "assets/events/20270108_clyso_day_cologne_banner_small.svg"
 backgroundhex: "#889aa4ff"
