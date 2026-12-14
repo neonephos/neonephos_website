@@ -20,7 +20,7 @@ const isApplicationPeriod =
 
 const ambassadorLink = isApplicationPeriod
   ? "https://share.hsforms.com/1adSxGqXUQu6NzhIoik9N5w4tvhy"
-  : "https://github.com/neonephos/outreach/blob/main/documents/outreach_committee_playbook/ambassadors/ambassador_program_outline.md"
+  : "https://outreachplaybook.neonephos.org/ambassador/ambassador_program_outline.html"
 
 const ambassadorLabel = isApplicationPeriod
   ? "Start Your Journey Now"
