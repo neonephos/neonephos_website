@@ -36,12 +36,12 @@ members:
     imgsrc: "https://media.licdn.com/dms/image/v2/D4E03AQEpaSdgwOEwJA/profile-displayphoto-scale_200_200/B4EaGteEvsHMAc-/0/1793911705563?e=2147483647&v=beta&t=rVE4OQXiZlaSW4b-sxzmsSFw26mDLRiIUDWhafm8FzI"
     role: "NeoNephos Ambassador"
     details:
-    linkedin: ""
+    linkedin: "https://www.linkedin.com/in/roberthstrand"
   - name: "Luca Berton"
     imgsrc: "https://lucaberton.com/_astro/luca-cutout.BkkKIxFv_17HLrq.avif"
     role: "NeoNephos Ambassador"
     details:
-    linkedin: ""
+    linkedin: "https://nl.linkedin.com/in/lucaberton?trk=public_post_feed-actor-name"
   - name: "Philipp Meier"
     imgsrc: "https://www.kubeboat.io/assets/philipp-gta.png"
     role: "NeoNephos Ambassador"
