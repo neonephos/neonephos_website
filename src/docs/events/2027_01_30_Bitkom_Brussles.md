@@ -1,5 +1,5 @@
 ---
-title: "Bitkom 2027"
+title: "Fosdem 2027"
 date: "2027-01-30"
 banner: "assets/events/20270130_fosdem_brussels_banner.svg"
 bannerMobile: "assets/events/20270130_fosdem_brussels_banner_mobile.svg"
