@@ -5,7 +5,7 @@ banner: "assets/events/20270130_fosdem_brussels_banner.svg"
 bannerMobile: "assets/events/20270130_fosdem_brussels_banner_mobile.svg"
 bannerSmall: "assets/events/20270130_fosdem_brussels_banner_small.svg"
 backgroundhex: "#889aa4ff"
-tags: ["neonephos", "bitkom"]
+tags: ["neonephos", "fosdem"]
 rssPubDate: "2026-12-14"
 published: true
 ---
