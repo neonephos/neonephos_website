@@ -32,13 +32,13 @@ members:
     role: "NeoNephos Ambassador"
     details:
     linkedin: "https://www.linkedin.com/in/velmira-georgieva-7879731a2/"
-  - name: "Roberth"
-    imgsrc: ""
+  - name: "Roberth Strand"
+    imgsrc: "https://media.licdn.com/dms/image/v2/D4E03AQEpaSdgwOEwJA/profile-displayphoto-scale_200_200/B4EaGteEvsHMAc-/0/1793911705563?e=2147483647&v=beta&t=rVE4OQXiZlaSW4b-sxzmsSFw26mDLRiIUDWhafm8FzI"
     role: "NeoNephos Ambassador"
     details:
     linkedin: ""
-  - name: "Luca Bertone"
-    imgsrc: ""
+  - name: "Luca Berton"
+    imgsrc: "https://lucaberton.com/_astro/luca-cutout.BkkKIxFv_17HLrq.avif"
     role: "NeoNephos Ambassador"
     details:
     linkedin: ""
