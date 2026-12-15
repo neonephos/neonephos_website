@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" width="1068.47961" height="596.94913" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1068.47961 596.94913"><metadata><?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-19357f37-3201-4e9c-b077-85c9024b8b64-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
+<?xpacket end="w"?></metadata>
+  <defs>
+    <linearGradient id="b" x1="-7646.10527" y1="1547.44452" x2="-6573.79221" y2="1692.35169" gradientTransform="translate(-6891.86338 1884.38633) rotate(-180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#039"/>
+      <stop offset=".27877" stop-color="#013396"/>
+      <stop offset=".4325" stop-color="#05338e"/>
+      <stop offset=".55574" stop-color="#0c3380"/>
+      <stop offset=".66284" stop-color="#15336d"/>
+      <stop offset=".75849" stop-color="#223354"/>
+      <stop offset=".84637" stop-color="#313335"/>
+      <stop offset=".85337" stop-color="#333"/>
+    </linearGradient>
+    <linearGradient id="c" x1="521.56171" y1="567.80039" x2="539.05488" y2="570.16433" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f6bff"/>
+      <stop offset=".22681" stop-color="#0f6afc"/>
+      <stop offset=".3519" stop-color="#1068f4"/>
+      <stop offset=".45219" stop-color="#1364e6"/>
+      <stop offset=".53934" stop-color="#165fd3"/>
+      <stop offset=".618" stop-color="#1b58b9"/>
+      <stop offset=".69055" stop-color="#204f9a"/>
+      <stop offset=".75836" stop-color="#274575"/>
+      <stop offset=".82079" stop-color="#2e394c"/>
+      <stop offset=".85337" stop-color="#333"/>
+    </linearGradient>
+    <linearGradient id="d" x1="-11246.42056" y1="567.80039" x2="-11228.92739" y2="570.16433" gradientTransform="translate(-10699.21826) scale(-1 1)" xlink:href="#c"/>
+  </defs>
+  <rect x="1.97525" y=".01143" width="1064.52394" height="596.97976" fill="#f4f9ff"/>
+  <path d="M938.72047.01476L-.19882.01446l-.00051,596.83242,583.44919.14202L938.72047.01476Z" fill="url(#b)"/>
+  <g>
+    <path d="M517.18285,583.43019h10.70148c5.52252,0,6.04799-8.79806,6.04294-14.02948l.45474-16.08938L517.18285,583.43019Z" fill="url(#c)"/>
+    <path d="M551.58116,583.43019h-10.70147c-5.52252,0-6.048-8.79806-6.04294-14.02948l-.45474-16.08938L551.58116,583.43019Z" fill="url(#d)"/>
+  </g>
+</svg>
