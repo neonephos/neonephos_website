@@ -51,7 +51,7 @@ members:
 alternates:
   - name: "Andreas Riexinger"
     imgsrc: "https://platform-logos-myprofile-api-prod.s3.us-east-2.amazonaws.com/ariexinger.png?v=1787212598361"
-    role: "TAC Vice Chair"
+    role: "TAC Vice Chair & Schwarz Digits Cloud GmbH & Co. KG Representative"
     details:
     linkedin:
   - name: "Michael Ziegelmeir"
