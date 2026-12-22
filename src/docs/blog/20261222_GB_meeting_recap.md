@@ -1,4 +1,3 @@
-<img width="2048" height="1535" alt="gbboard" src="https://github.com/user-attachments/assets/347724ce-915e-488d-8b0a-6b67bd6046ff" />
 ---
 title: "NNF Governing Board Meeting Recap"
 date: "2026-12-22"
@@ -11,6 +10,9 @@ tags:
     
 published: true
 ---
+
+ <img width="50%" alt="gbboard" src="https://github.com/user-attachments/assets/8f0a7470-a29a-43e3-846c-581b7396c308" />
+
 # First NeoNephos Foundation Governing Board meeting in the new NNF TestLab in Frankfurt 
  
 Last Wednesday, December 15 and 16, the 𝗡𝗲𝗼𝗡𝗲𝗽𝗵𝗼𝘀 𝗚𝗼𝘃𝗲𝗿𝗻𝗶𝗻𝗴 𝗕𝗼𝗮𝗿𝗱 came together in our new TestLab in Frankfurt for a two-day strategic workshop to align on common goals for the coming year.  
@@ -42,6 +44,4 @@ If you’re interested in joining the conversation on cloud native sovereignty, 
 [LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
 [GitHub](https://github.com/neonephos)
 
- <img width="50%" alt="gbboard" src="https://github.com/user-attachments/assets/8f0a7470-a29a-43e3-846c-581b7396c308" />
- 
 Happy holidays and see you in 2027! 
