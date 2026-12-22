@@ -7,6 +7,34 @@
   <language>en</language>
   
   <item>
+    <title><![CDATA[NNF Governing Board Meeting Recap]]></title>
+    <link>https://neonephos.org/blog/20261222_GB_meeting_recap</link>
+    <guid>https://neonephos.org/blog/20261222_GB_meeting_recap</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[<p><img src="https://neonephos.org/assets/blog/20261222_GB_meeting_recap_banner.svg" alt="NNF Governing Board Meeting Recap banner" /></p><p>Last Wednesday, December 15 and 16, the 𝗡𝗲𝗼𝗡𝗲𝗽𝗵𝗼𝘀 𝗚𝗼𝘃𝗲𝗿𝗻𝗶𝗻𝗴 𝗕𝗼𝗮𝗿𝗱 came together in our new TestLab in Frankfurt for a two-day strategic workshop to align on common goals for the coming year.</p>
+<p>The first day was primarily focused on key strategic questions regarding the Foundation's future. This concerned core topics such as how our charter should be improved to more closely align with our mission and what the future of our Foundation could look like past the timeframe of the IPCEI-CIS initiative.
+On the second day the workshop was opened to our Ambassadors to include the voice of the community in our strategic discussions. The main topics that day were questions concerning the community and cloud native ecosystems, such as how to effectively create blueprints to offer feasible instructions on how our projects work together and how to best promote the real-world adoption of our projects. We also had further discussions about commercialization opportunities and initiating the NeoNephos Conformance Program.</p>
+<p>2026 has been an important year for NeoNephos. New members and projects joined the Foundation, governance structures evolved, and initiatives such as the project Lifecycle Policy helped establish clearer processes.<br>
+Building on this progress, the Governing Board focused on translating our long-term strategy into concrete activities for 2027.</p>
+<p><strong>Solving real infrastructure challenges</strong>
+During the first half of the coming year, we will focus on several topics. A key priority is to align on an updated mission statement which more closely reflects our current ambitions.
+Another priority is the introduction of NeoNephos Blueprints, providing practical instructions on how different projects work together to solve real infrastructure challenges.<br>
+This is accompanied by more actively promoting adoption stories of our projects, showing which real-world problems our projects solve today.</p>
+<p>2027 will also be the year of strong event participation. KubeCon+CloudNativeCon Europe is coming up, and we have already started preparing. One highlight of our event ambitions is our own dedicated NeoNephos event, with details to follow. Next to our project-level event initiatives such as the Gardener Hackathon series, we are also planning to introduce a NeoNephos Hackathon.</p>
+<p><strong>NeoNephos Conformance Program &amp; Commercialization Activities</strong>
+The second half of 2027 will be about initiating a NeoNephos Conformance program, standardizing how external projects can be compliant with NeoNephos projects.
+We will also start a commercialization working group, offering a formal place to discuss how companies can commercialize NeoNephos projects and standards by using, marketing and integrating them, for themselves or for others.</p>
+<p>This Governing Board meeting was also the first time that we used our TestLab on the premises of Cloud&amp;Heat at the Eurotheum in the heart of Frankfurt am Main.</p>
+<p><strong>𝗔 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗶𝘀 𝗯𝘂𝗶𝗹𝘁 𝗯𝘆 𝘁𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼 𝘁𝗮𝗸𝗲 𝗽𝗮𝗿𝘁. 𝗟𝗲𝘁'𝘀 𝗺𝗮𝗸𝗲 𝟮𝟬𝟮𝟳 𝗵𝗮𝗽𝗽𝗲𝗻!</strong>
+As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.<br>
+If you’re interested in joining the conversation on cloud native sovereignty, get in touch:</p>
+<p>Zulip
+LinkedIn
+GitHub</p>
+<p>Happy holidays and see you in 2027!</p>
+]]></description>
+  </item>
+  <item>
     <title><![CDATA[New General Member Announcement]]></title>
     <link>https://neonephos.org/blog/20261204_B1-systems_new_general_member_announcement</link>
     <guid>https://neonephos.org/blog/20261204_B1-systems_new_general_member_announcement</guid>
@@ -453,34 +481,6 @@ Register here and use the discount code OSSEU25NEO for 20% off the Attendee regi
 <p>This sums up our rundown for July. But the future looks even brigther, with new member announcements and more!</p>
 <p><strong>Stay tuned: Exciting things ahead!</strong></p>
 <p>The NeoNephos Foundation</p>
-]]></description>
-  </item>
-  <item>
-    <title><![CDATA[undefined]]></title>
-    <link>https://neonephos.org/blog/20261222_GB_meeting_recap</link>
-    <guid>https://neonephos.org/blog/20261222_GB_meeting_recap</guid>
-    <pubDate>Invalid Date</pubDate>
-    <description><![CDATA[<p><img src="https://neonephos.org/assets/blog/default_banner.jpg" alt="undefined banner" /></p><p>Last Wednesday, December 15 and 16, the 𝗡𝗲𝗼𝗡𝗲𝗽𝗵𝗼𝘀 𝗚𝗼𝘃𝗲𝗿𝗻𝗶𝗻𝗴 𝗕𝗼𝗮𝗿𝗱 came together in our new TestLab in Frankfurt for a two-day strategic workshop to align on common goals for the coming year.</p>
-<p>The first day was primarily focused on key strategic questions regarding the Foundation's future. This concerned core topics such as how our charter should be improved to more closely align with our mission and what the future of our Foundation could look like past the timeframe of the IPCEI-CIS initiative.
-On the second day the workshop was opened to our Ambassadors to include the voice of the community in our strategic discussions. The main topics that day were questions concerning the community and cloud native ecosystems, such as how to effectively create blueprints to offer feasible instructions on how our projects work together and how to best promote the real-world adoption of our projects. We also had further discussions about commercialization opportunities and initiating the NeoNephos Conformance Program.</p>
-<p>2026 has been an important year for NeoNephos. New members and projects joined the Foundation, governance structures evolved, and initiatives such as the project Lifecycle Policy helped establish clearer processes.<br>
-Building on this progress, the Governing Board focused on translating our long-term strategy into concrete activities for 2027.</p>
-<p><strong>Solving real infrastructure challenges</strong>
-During the first half of the coming year, we will focus on several topics. A key priority is to align on an updated mission statement which more closely reflects our current ambitions.
-Another priority is the introduction of NeoNephos Blueprints, providing practical instructions on how different projects work together to solve real infrastructure challenges.<br>
-This is accompanied by more actively promoting adoption stories of our projects, showing which real-world problems our projects solve today.</p>
-<p>2027 will also be the year of strong event participation. KubeCon+CloudNativeCon Europe is coming up, and we have already started preparing. One highlight of our event ambitions is our own dedicated NeoNephos event, with details to follow. Next to our project-level event initiatives such as the Gardener Hackathon series, we are also planning to introduce a NeoNephos Hackathon.</p>
-<p><strong>NeoNephos Conformance Program &amp; Commercialization Activities</strong>
-The second half of 2027 will be about initiating a NeoNephos Conformance program, standardizing how external projects can be compliant with NeoNephos projects.
-We will also start a commercialization working group, offering a formal place to discuss how companies can commercialize NeoNephos projects and standards by using, marketing and integrating them, for themselves or for others.</p>
-<p>This Governing Board meeting was also the first time that we used our TestLab on the premises of Cloud&amp;Heat at the Eurotheum in the heart of Frankfurt am Main.</p>
-<p><strong>𝗔 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗶𝘀 𝗯𝘂𝗶𝗹𝘁 𝗯𝘆 𝘁𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼 𝘁𝗮𝗸𝗲 𝗽𝗮𝗿𝘁. 𝗟𝗲𝘁'𝘀 𝗺𝗮𝗸𝗲 𝟮𝟬𝟮𝟳 𝗵𝗮𝗽𝗽𝗲𝗻!</strong>
-As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.<br>
-If you’re interested in joining the conversation on cloud native sovereignty, get in touch:</p>
-<p>Zulip
-LinkedIn
-GitHub</p>
-<p>Happy holidays and see you in 2027!</p>
 ]]></description>
   </item>
 </channel>
