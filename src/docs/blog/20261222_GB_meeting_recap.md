@@ -1,3 +1,4 @@
+<img width="2048" height="1535" alt="gbboard" src="https://github.com/user-attachments/assets/347724ce-915e-488d-8b0a-6b67bd6046ff" />
 ---
 title: "NNF Governing Board Meeting Recap"
 date: "2026-12-22"
@@ -13,7 +14,7 @@ published: true
 # First NeoNephos Foundation Governing Board meeting in the new NNF TestLab in Frankfurt 
  
 Last Wednesday, December 15 and 16, the 𝗡𝗲𝗼𝗡𝗲𝗽𝗵𝗼𝘀 𝗚𝗼𝘃𝗲𝗿𝗻𝗶𝗻𝗴 𝗕𝗼𝗮𝗿𝗱 came together in our new TestLab in Frankfurt for a two-day strategic workshop to align on common goals for the coming year.  
- 
+
 The first day was primarily focused on key strategic questions regarding the Foundation's future. This concerned core topics such as how our charter should be improved to more closely align with our mission and what the future of our Foundation could look like past the timeframe of the IPCEI-CIS initiative. 
 On the second day the workshop was opened to our Ambassadors to include the voice of the community in our strategic discussions. The main topics that day were questions concerning the community and cloud native ecosystems, such as how to effectively create blueprints to offer feasible instructions on how our projects work together and how to best promote the real-world adoption of our projects. We also had further discussions about commercialization opportunities and initiating the NeoNephos Conformance Program. 
  
@@ -40,5 +41,7 @@ If you’re interested in joining the conversation on cloud native sovereignty, 
 [Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion)
 [LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
 [GitHub](https://github.com/neonephos)
+
+ <img width="50%" alt="gbboard" src="https://github.com/user-attachments/assets/8f0a7470-a29a-43e3-846c-581b7396c308" />
  
 Happy holidays and see you in 2027! 
