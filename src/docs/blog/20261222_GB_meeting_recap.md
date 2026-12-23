@@ -11,7 +11,7 @@ tags:
 published: true
 ---
 
- <img width="100%" alt="gbboard" alt="Image (3)" src="https://github.com/user-attachments/assets/e4ceda63-3513-4dcb-b318-2b0e8b5e184d" />
+ <img width="100%" alt="gbboard" src="https://github.com/user-attachments/assets/e4ceda63-3513-4dcb-b318-2b0e8b5e184d" />
 
 # First NeoNephos Foundation Governing Board meeting in the new NNF TestLab in Frankfurt 
  
