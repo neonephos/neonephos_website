@@ -34,8 +34,8 @@ This is accompanied by more actively promoting adoption stories of our projects,
 The second half of 2027 will be about initiating a NeoNephos Conformance program, standardizing how external projects can be compliant with NeoNephos projects. 
 We will also start a commercialization working group, offering a formal place to discuss how companies can commercialize NeoNephos projects and standards by using, marketing and integrating them, for themselves or for others. 
  
-This Governing Board meeting was also the first time that we used our TestLab on the premises of Cloud&Heat at the Eurotheum in the heart of Frankfurt am Main. 
- 
+This Governing Board meeting was also the first time that we used the meeting space on the premises of Cloud&Heat at the Eurotheum in the heart of Frankfurt am Main where the NeoNephos Lab is hosted.
+
 **𝗔 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗶𝘀 𝗯𝘂𝗶𝗹𝘁 𝗯𝘆 𝘁𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼 𝘁𝗮𝗸𝗲 𝗽𝗮𝗿𝘁. 𝗟𝗲𝘁'𝘀 𝗺𝗮𝗸𝗲 𝟮𝟬𝟮𝟳 𝗵𝗮𝗽𝗽𝗲𝗻!**
 As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.  
 If you’re interested in joining the conversation on cloud native sovereignty, get in touch: 
