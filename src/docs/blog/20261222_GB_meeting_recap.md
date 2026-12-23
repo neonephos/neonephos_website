@@ -11,7 +11,7 @@ tags:
 published: true
 ---
 
- <img width="50%" alt="gbboard" src="https://github.com/user-attachments/assets/8f0a7470-a29a-43e3-846c-581b7396c308" />
+ <img width="100%" alt="gbboard" alt="Image (3) 1" src="https://github.com/user-attachments/assets/e4ceda63-3513-4dcb-b318-2b0e8b5e184d" />
 
 # First NeoNephos Foundation Governing Board meeting in the new NNF TestLab in Frankfurt 
  
@@ -40,8 +40,8 @@ This Governing Board meeting was also the first time that we used the meeting sp
 As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.  
 If you’re interested in joining the conversation on cloud native sovereignty, get in touch: 
  
-[Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion)
-[LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
-[GitHub](https://github.com/neonephos)
+🚀[Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion)
+🚀[LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
+🚀[GitHub](https://github.com/neonephos)
 
 Happy holidays and see you in 2027! 
