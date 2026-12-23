@@ -40,8 +40,8 @@ This Governing Board meeting was also the first time that we used the meeting sp
 As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.  
 If you’re interested in joining the conversation on cloud native sovereignty, get in touch: 
  
-🚀[Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion)
-🚀[LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
-🚀[GitHub](https://github.com/neonephos)
+- [Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion)
+- [LinkedIn](https://www.linkedin.com/company/neonephos-foundation)
+- [GitHub](https://github.com/neonephos)
 
 Happy holidays and see you in 2027! 
