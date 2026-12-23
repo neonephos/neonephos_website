@@ -1,6 +1,6 @@
 ---
 title: "NNF Governing Board Meeting Recap"
-date: "2026-12-22"
+date: "2026-12-23"
 banner: "assets/blog/20261222_GB_meeting_recap_banner.svg"
 authors:
     - "neonephos-team"
@@ -11,7 +11,7 @@ tags:
 published: true
 ---
 
- <img width="100%" alt="gbboard" alt="Image (3) 1" src="https://github.com/user-attachments/assets/e4ceda63-3513-4dcb-b318-2b0e8b5e184d" />
+ <img width="100%" alt="gbboard" src="https://github.com/user-attachments/assets/e4ceda63-3513-4dcb-b318-2b0e8b5e184d" />
 
 # First NeoNephos Foundation Governing Board meeting in the new NNF TestLab in Frankfurt 
  
@@ -37,6 +37,7 @@ We will also start a commercialization working group, offering a formal place to
 This Governing Board meeting was also the first time that we used the meeting space on the premises of Cloud&Heat at the Eurotheum in the heart of Frankfurt am Main where the NeoNephos Lab is hosted.
 
 **𝗔 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗶𝘀 𝗯𝘂𝗶𝗹𝘁 𝗯𝘆 𝘁𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝘄𝗵𝗼 𝘁𝗮𝗸𝗲 𝗽𝗮𝗿𝘁. 𝗟𝗲𝘁'𝘀 𝗺𝗮𝗸𝗲 𝟮𝟬𝟮𝟳 𝗵𝗮𝗽𝗽𝗲𝗻!**
+
 As 2026 comes to an end, we want to thank everyone who has contributed to the NeoNephos Foundation throughout the year.  
 If you’re interested in joining the conversation on cloud native sovereignty, get in touch: 
  
