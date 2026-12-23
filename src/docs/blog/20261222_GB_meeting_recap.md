@@ -25,8 +25,8 @@ Building on this progress, the Governing Board focused on translating our long-t
  
 **Solving real infrastructure challenges**
 During the first half of the coming year, we will focus on several topics. A key priority is to align on an updated mission statement which more closely reflects our current ambitions. 
-Another priority is the introduction of NeoNephos Blueprints, providing practical instructions on how different projects work together to solve real infrastructure challenges.  
-This is accompanied by more actively promoting adoption stories of our projects, showing which real-world problems our projects solve today. 
+Another priority is the introduction of NeoNephos Blueprints, providing practical instructions on how different projects work together to solve real infrastructure challenges.  This is accompanied by more actively promoting adoption stories of our projects, showing which real-world problems our projects solve today. And this is all accompanied by a strong focus on building out our NeoNephos TestLab, another core topic on the agenda.
+Look out for the announcement of our new SIGs if you'd like to contribute to or stay informed about these topics!
  
 2027 will also be the year of strong event participation. We'll kick the year off by participating at FOSDEM, where we will [share a booth with OpenInfra](https://github.com/neonephos/events/issues/24#issuecomment-7741282970). KubeCon+CloudNativeCon Europe is coming up right after, and we have already [started preparing](https://github.com/neonephos/events/issues/23). One highlight of our event ambitions is our own dedicated NeoNephos event, with details to follow. Next to our project-level event initiatives such as the Gardener Hackathon series, we are also planning to introduce NeoNephos Hackathons. 
  
